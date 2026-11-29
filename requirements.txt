@@ -14,3 +14,4 @@ sweetviz
 category_encoders
 featuretools
 Tsfresh
+scikit-learn
